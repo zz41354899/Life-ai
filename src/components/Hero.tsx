@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
-import orbLogo from "@/assets/orb-logo.png";
+import videoBackground from "@/assets/mixkit-a-light-mist-continuously-flows-generating-a-soft-light-texture-50939-hd-ready.mp4";
 import { motion } from "framer-motion";
 import SplitText from "@/components/SplitText";
 import {
@@ -12,27 +12,15 @@ import {
 const Hero = () => {
   return (
     <section className="min-h-screen flex items-center justify-center relative overflow-hidden">
-      {/* Large Glowing Orb Background */}
-      <motion.div
-        className="absolute inset-0 flex items-center justify-center"
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true }}
-        variants={scaleInVariants}
+      {/* Video Background */}
+      <video
+        autoPlay
+        muted
+        loop
+        className="absolute inset-0 w-full h-full object-cover"
       >
-        <div className="hero-orb-container">
-          <div className="hero-orb">
-            <img 
-              src={orbLogo} 
-              alt="ORB AI" 
-              className="w-full h-full object-cover opacity-90"
-            />
-          </div>
-          <div className="hero-orb-ripple hero-orb-ripple-1" />
-          <div className="hero-orb-ripple hero-orb-ripple-2" />
-          <div className="hero-orb-ripple hero-orb-ripple-3" />
-        </div>
-      </motion.div>
+        <source src={videoBackground} type="video/mp4" />
+      </video>
       
       {/* Translucent Overlay for Text Readability */}
       <div className="absolute inset-0 bg-gradient-to-b from-background/60 via-background/40 to-background/60 backdrop-blur-[2px]" />

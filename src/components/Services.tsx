@@ -100,22 +100,6 @@ const Services = () => {
           ))}
         </motion.div>
         
-        <motion.div
-          className="text-center"
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true }}
-          variants={fadeInVariants}
-          transition={{ delay: 0.2 }}
-        >
-          <Button 
-            size="lg" 
-            variant="outline"
-            className="neumorphic hover:shadow-glow transition-smooth rounded-2xl px-8"
-          >
-            Explore All Services
-          </Button>
-        </motion.div>
       </div>
     </section>
   );

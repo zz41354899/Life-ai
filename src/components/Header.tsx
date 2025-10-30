@@ -72,20 +72,6 @@ const Header = () => {
               <Menu className="w-6 h-6" />
             )}
           </motion.button>
-
-          {/* Contact Button */}
-          <motion.div
-            initial={{ opacity: 0, x: 20 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.5 }}
-          >
-            <Button 
-              size="sm"
-              className="neumorphic hover:shadow-soft transition-smooth rounded-xl"
-            >
-              Contact Us
-            </Button>
-          </motion.div>
         </div>
       </nav>
 
