@@ -10,6 +10,16 @@ import {
 } from "@/utils/animations";
 
 const Hero = () => {
+  const handleScrollDown = () => {
+    const element = document.getElementById("quote");
+    if (element) {
+      element.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+      });
+    }
+  };
+
   return (
     <section className="min-h-screen flex items-center justify-center relative overflow-hidden">
       {/* Video Background */}
@@ -53,6 +63,7 @@ const Hero = () => {
         >
           <Button 
             size="lg" 
+            onClick={handleScrollDown}
             className="neumorphic hover:shadow-glow transition-smooth text-lg px-10 py-7 rounded-2xl group bg-card hover:bg-card/90 text-foreground"
           >
             Get Started
